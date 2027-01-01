@@ -1,0 +1,14 @@
+{
+  "name": "aurevan-protection-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AUREVAN PROTECTION backend — protection API, manifest signing, private GitHub source archive. Zero required npm dependencies: built on Node.js built-ins only (http, crypto, sqlite, https, zlib).",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node ../tests/test-backend-api.mjs"
+  }
+}
